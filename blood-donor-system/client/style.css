@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: rgb(7, 6, 6);
+  text-align: center;
+
+  background: linear-gradient(180deg, #ffffff, #f5deb3, #ff4b2b);
+
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow: hidden;
+
+  font-size: 16px; /* FIX */
+}
+
+/* Remove huge spacing */
+h1, h2 {
+  margin-top: 150px; /* FIX */
+}
+
+.container {
+  margin-top: 20px;
+}
+
+a, button {
+  display: inline-block;
+  margin: 20px;
+  padding: 10px 20px;
+  border-radius: 25px;
+
+  text-decoration: none;
+  background: white;
+  color: #ff5a41;
+
+  font-weight: bold;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+
+  font-size: 16px; /* FIX */
+}
+
+a:hover, button:hover {
+  background: #ffe6ec;
+  transform: scale(1.05);
+}
+
+input {
+  padding: 12px;
+  margin: 10px;
+  border-radius: 20px;
+  border: 1px solid #ff5a41;
+
+  width: 90%;          /* FIX */
+  max-width: 400px;    /* FIX */
+
+  font-size: 16px;
+}
+
+form {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 20px;
+
+  display: inline-block;
+  margin-top: 20px;
+
+  font-size: 16px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  color: #333;
+
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 15px;
+
+  width: 200px;
+}
+
+footer {
+  margin-top: 300px; /* FIX */
+  font-size: 14px;
+  opacity: 0.8;
+}
